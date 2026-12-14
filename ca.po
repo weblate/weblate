@@ -18,15 +18,16 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2019-12-17 09:32-0800\n"
-"PO-Revision-Date: 2018-08-20 10:51+0000\n"
-"Last-Translator: Robert Antoni Buj Gelonch <rbuj@fedoraproject.org>\n"
-"Language-Team: Catalan (http://www.transifex.com/projects/p/pykickstart/language/ca/)\n"
+"PO-Revision-Date: 2026-12-15 18:18+0000\n"
+"Last-Translator: naly zzwd <xeanhort007@gmail.com>\n"
+"Language-Team: Catalan <https://translate.fedoraproject.org/projects/"
+"pykickstart/rhel8-branch/ca/>\n"
 "Language: ca\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Zanata 4.6.2\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: ../pykickstart/base.py:215
 #, python-format
@@ -232,10 +233,13 @@ msgid ""
 "fatal error from kickstart. Please modify your kickstart file to remove the "
 "option."
 msgstr ""
+"S'ha ignorat l'opció en desús a la línia %s:  L'ordre ignoredisk ja no admet "
+"l'opció --interactive.  En futures versions, això provocarà un error fatal "
+"del kickstart. Modifiqueu el fitxer kickstart per eliminar l'opció."
 
 #: ../pykickstart/commands/ignoredisk.py:172
 msgid "--interactive option of ignoredisk command is no longer supported."
-msgstr ""
+msgstr "L'opció --interactive de l'ordre ignoredisk ja no s'admet."
 
 #: ../pykickstart/commands/sshkey.py:109 ../pykickstart/commands/sshpw.py:170
 #, python-format
@@ -359,7 +363,7 @@ msgstr "«--mkfsoptions» requereix --reformat"
 
 #: ../pykickstart/commands/syspurpose.py:86
 msgid "The syspurpose command does not take positional arguments!"
-msgstr ""
+msgstr "L'ordre syspurpose no admet arguments posicionals!"
 
 #: ../pykickstart/commands/zerombr.py:62
 #, python-format
@@ -422,18 +426,18 @@ msgstr ""
 #, python-format
 msgid ""
 "An action %(action)s on namespace %(namespace)s has already been defined."
-msgstr ""
+msgstr "Ja s'ha definit una acció %(action)s a l'espai de noms %(namespace)s."
 
 #: ../pykickstart/commands/nvdimm.py:150
 #, python-format
 msgid ""
 "An action %(action)s on devices %(blockdevs)s has already been defined."
-msgstr ""
+msgstr "Ja s'ha definit una acció %(action)s als dispositius %(blockdevs)s."
 
 #: ../pykickstart/commands/nvdimm.py:155
 #, python-format
 msgid "Action %(action)s requires --namespace argument to be set"
-msgstr ""
+msgstr "L'acció %(action)s requereix que s'estableixi l'argument --namespace"
 
 #: ../pykickstart/commands/nvdimm.py:158
 #, python-format
@@ -441,12 +445,16 @@ msgid ""
 "Action %(action)s with mode %(mode)s requires --sectorsize argument to be "
 "set"
 msgstr ""
+"L'acció %(action)s amb el mode %(mode)s requereix que s'estableixi "
+"l'argument --sectorsize"
 
 #: ../pykickstart/commands/nvdimm.py:162
 #, python-format
 msgid ""
 "Action %(action)s requires --namespace or --blockdevs argument to be set"
 msgstr ""
+"L'acció %(action)s requereix que s'estableixi l'argument --namespace o --"
+"blockdevs"
 
 #: ../pykickstart/commands/rescue.py:77
 msgid ""
@@ -537,7 +545,7 @@ msgstr ""
 
 #: ../pykickstart/commands/rhsm.py:109
 msgid "Empty string is not a valid activation key."
-msgstr ""
+msgstr "Una cadena buida no és una clau d'activació vàlida."
 
 #: ../pykickstart/commands/raid.py:348
 #, python-format
@@ -693,7 +701,7 @@ msgstr "No poden utilitzar-se alhora les ordres mount i reqpart"
 
 #: ../pykickstart/commands/module.py:134
 msgid "The enable module command does not take position arguments!"
-msgstr ""
+msgstr "L'ordre d'activació de mòduls no admet arguments posicionals!"
 
 #: ../pykickstart/commands/partition.py:448
 #, python-format
